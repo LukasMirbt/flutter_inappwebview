@@ -376,7 +376,7 @@ class AndroidInAppWebViewWidget extends PlatformInAppWebViewWidget {
     required Map<String, dynamic> creationParams,
   }) {
     if (hybridComposition) {
-      return PlatformViewsService.initExpensiveAndroidView(
+      return PlatformViewsService.initAndroidView(
         id: id,
         viewType: viewType,
         layoutDirection: layoutDirection,
